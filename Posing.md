@@ -63,4 +63,4 @@ Here is a list of settings which is suitable for our pose:
 * In = 1 (Ease in and Ease out. Could be made longer, typically 0.8 secs).
 * Out = 1
 
-Once the “Export Animation” button has been click, a file selection window appears. There the export file name and location is specified.
+Once the “Export Animation” button has been clicked, a file selection window appears. In this window the export file name and location is specified.
