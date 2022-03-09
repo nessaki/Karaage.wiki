@@ -40,8 +40,8 @@ A _Keyframe_: is a set of bones and their transformation data (location, rotatio
 ## Creating a Keyframe
 Creating a keyframe for a pose is just a few steps.
 
-Select all changed bones.
-While the mouse cursor is inside the 3D view, press the “i” key on the keyboard. A "Pop up Box" appears where the transformation type to be keyframed is selected. 
+* Select all changed bones.
+* While the mouse cursor is inside the 3D view, press the “i” key on the keyboard. A "Pop up Box" appears where the transformation type to be keyframed is selected. 
 
 If we only changed rotation for example, we would select rotation.
 
