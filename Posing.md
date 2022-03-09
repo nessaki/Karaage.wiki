@@ -9,7 +9,7 @@ Note: You can select other templates or even a saved blend file with your charac
 
 Karaage displays all bones as light green circles by default. You may select the circles and move them around (use keyboard shortcut: “g”) and or rotate them (use keyboard shortcut:”r”) . However, these actions you do to one bone can potentially affect other connected bones as well.
 
-That is: Karaage has built-in constraints which cause connected (chained) bones to move all together in a somewhat natural way. This chained movement is also known as "Targetless IK"
+Karaage has built-in constraints which cause connected (chained) bones to move all together in a somewhat natural way. This chained movement is also known as "Targetless IK"
 
 You should now be able to go ahead and grab the bones and move them around until the character is posed as you desire. 
 However there is some additional information about Targetless IK that you might find helpfult: (add info here)
